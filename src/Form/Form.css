@@ -73,3 +73,7 @@ button {
     background-color: red;
     margin-left: 40%;
 }
+
+form {
+    background-color: white;
+}
